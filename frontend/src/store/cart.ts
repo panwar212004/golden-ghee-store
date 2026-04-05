@@ -3,6 +3,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { CartItem } from '@/types';
+export type { CartItem };
 
 interface CartState {
   items: CartItem[];
