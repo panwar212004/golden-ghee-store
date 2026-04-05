@@ -7,3 +7,8 @@ dist/
 .DS_Store
 *.log
 .vscode/
+.vercel/
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.vercel/

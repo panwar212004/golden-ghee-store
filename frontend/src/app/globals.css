@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(40 30% 98%);
+  --color-foreground: hsl(25 30% 15%);
+  --color-card: hsl(40 25% 99%);
+  --color-card-foreground: hsl(25 30% 15%);
+  --color-popover: hsl(40 25% 99%);
+  --color-popover-foreground: hsl(25 30% 15%);
+  --color-primary: hsl(38 80% 45%);
+  --color-primary-foreground: hsl(40 30% 98%);
+  --color-secondary: hsl(38 25% 94%);
+  --color-secondary-foreground: hsl(25 30% 20%);
+  --color-muted: hsl(35 15% 92%);
+  --color-muted-foreground: hsl(25 15% 45%);
+  --color-accent: hsl(35 40% 90%);
+  --color-accent-foreground: hsl(25 30% 15%);
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  --color-border: hsl(35 20% 88%);
+  --color-input: hsl(35 20% 88%);
+  --color-ring: hsl(38 80% 45%);
+  --radius: 0.75rem;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+}
